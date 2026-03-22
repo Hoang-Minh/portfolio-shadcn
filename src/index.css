@@ -57,3 +57,9 @@
     @apply bg-background text-foreground;
   }
 }
+
+.dot-bg {
+  background-color: #09090b;
+  background-image: radial-gradient(circle, #27272a 1px, transparent 1px);
+  background-size: 24px 24px;
+}
